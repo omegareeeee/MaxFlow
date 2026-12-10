@@ -1,0 +1,4 @@
+12/10/26
+I am contemplating using either Go, C# (both of which I have a desire to understand the syntax), or keeping it safe and use Python
+The data structure should be similar to the Max Flow problem seen in class, but many sinks should be added to find the pipe with the most Flow
+Since the data structure is changing I'm pretty sure that the algorithm will be tweaked
