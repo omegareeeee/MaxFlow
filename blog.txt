@@ -2,3 +2,11 @@
 I am contemplating using either Go, C# (both of which I have a desire to understand the syntax), or keeping it safe and use Python
 The data structure should be similar to the Max Flow problem seen in class, but many sinks should be added to find the pipe with the most Flow
 Since the data structure is changing I'm pretty sure that the algorithm will be tweaked
+
+12/12/26
+I was thinking of using the Ford-Fulkerson Method to find the max flow, but since the graph requires a single source and a single sinks
+the graph of the water pipe requires some tweaking since we have many sinks.
+
+Expanding on the Data Structure, it is going to be a Tree (since houses have 1 source of water, to my knowledge), should have no cycles (if we are not including the drains)
+
+I figured out a solution during the last discussion to a similar problem, we can add a theortical sink that connects all the leafs to a sink each value connecting the leaf to the sink should be the same value of the leaf
