@@ -10,3 +10,9 @@ the graph of the water pipe requires some tweaking since we have many sinks.
 Expanding on the Data Structure, it is going to be a Tree (since houses have 1 source of water, to my knowledge), should have no cycles (if we are not including the drains)
 
 I figured out a solution during the last discussion to a similar problem, we can add a theortical sink that connects all the leafs to a sink each value connecting the leaf to the sink should be the same value of the leaf
+
+12/14/26
+I think the general setups to get this assignment done are
+1. implement the data structure
+2. implement the Ford-Fulkerson
+3. build a build graph w/ 1 source and 1 sink so we can run Ford-Fulkerson
